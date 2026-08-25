@@ -1,0 +1,253 @@
+*{box-sizing:border-box}
+:root{
+  --pink:#ff668d;
+  --pink2:#ffb2c5;
+  --red:#7d092f;
+  --dark:#070207;
+  --panel:rgba(35,5,18,.78);
+}
+html,body{margin:0;width:100%;height:100%;background:#000;color:#fff}
+body{font-family:Montserrat,Arial,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit}
+.app{position:relative;width:100vw;height:100vh;overflow:hidden;background:
+radial-gradient(circle at 50% 0%,rgba(150,0,25,.8),transparent 30%),
+radial-gradient(circle at 50% 70%,rgba(80,0,38,.4),transparent 48%),
+linear-gradient(#150005,#050105 55%,#000)}
+.bg-glow{position:absolute;border-radius:50%;filter:blur(85px);pointer-events:none;opacity:.35}
+.glow-a{width:380px;height:280px;background:#d0003f;top:-180px;left:10%}
+.glow-b{width:320px;height:320px;background:#7b003c;right:-170px;bottom:-150px}
+.page{position:absolute;inset:0;padding:24px;display:flex;align-items:center;justify-content:center;
+opacity:0;visibility:hidden;transform:translateY(15px) scale(.98);transition:.65s ease;z-index:1}
+.page.active{opacity:1;visibility:visible;transform:none;z-index:2}
+.center{text-align:center;width:min(92vw,700px)}
+.wide{width:min(94vw,760px)}
+h1,h2,h3{font-family:"Cormorant Garamond",serif}
+h1{font-size:clamp(36px,6vw,58px);margin:10px 0 14px;letter-spacing:.7px;text-shadow:0 0 22px rgba(255,80,130,.18)}
+h1 span{color:var(--pink2);text-shadow:0 0 20px rgba(255,80,130,.45)}
+.soft{font-family:"Cormorant Garamond",serif;color:#a98291;font-style:italic;letter-spacing:1px}
+.tiny{font-size:10px;letter-spacing:4px;color:#9f7180;text-transform:uppercase}
+.close{position:absolute;right:13px;top:10px;border:0;background:transparent;color:#b98594;font-size:25px;cursor:pointer}
+.pass-card{position:relative;width:min(88vw,360px);padding:24px 24px 22px;text-align:center;
+background:linear-gradient(145deg,rgba(58,7,28,.82),rgba(10,2,7,.94));
+border:1px solid rgba(255,94,137,.25);border-radius:20px;box-shadow:0 20px 90px #000,0 0 35px rgba(255,20,90,.12)}
+.round-photo{width:150px;height:185px;margin:0 auto 0;border-radius:20px 20px 7px 7px;border:1px solid rgba(255,121,154,.35);
+display:grid;place-items:center;color:#ffd6df;background:linear-gradient(145deg,#5d1730,#1b0610 60%,#81314c);
+font-family:"Cormorant Garamond",serif;font-size:28px;line-height:1.1;box-shadow:0 0 28px rgba(255,48,100,.18)}
+.pass-label{padding:11px;border-radius:0 0 12px 12px;border:1px solid rgba(255,80,125,.18);border-top:0;font-size:10px;letter-spacing:4px;color:#e2a4b5}
+.hint{cursor:pointer}
+.pin-dots{display:flex;justify-content:center;gap:13px;margin:17px 0}
+.pin-dots i{width:8px;height:8px;border-radius:50%;background:#63394a}
+.pin-dots i.on{background:#fff;box-shadow:0 0 13px var(--pink)}
+.keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.keypad button{height:47px;border:1px solid rgba(255,255,255,.04);border-radius:10px;background:rgba(20,3,12,.8);cursor:pointer}
+.keypad button:hover{background:rgba(255,45,100,.13);box-shadow:0 0 18px rgba(255,50,110,.15)}
+.error{height:15px;margin:10px 0 0;color:#ff779c;font-size:10px}
+.bear{width:80px;height:80px;margin:auto;border-radius:50%;display:grid;place-items:center;font-size:46px;
+background:radial-gradient(circle,#ffb1c2,#47091f 58%,transparent 70%);filter:drop-shadow(0 0 17px rgba(255,70,120,.65))}
+.hmm{margin-top:-4px;font-family:"Cormorant Garamond",serif;font-size:20px;color:#fff}
+.loading-title{font-size:22px;margin-top:90px;letter-spacing:3px}
+.loading-title span{color:#e99aaa}
+.loader{width:min(70vw,260px);height:5px;border-radius:10px;background:#3a1722;margin:20px auto 12px;overflow:hidden}
+.loader span{display:block;width:0;height:100%;background:linear-gradient(90deg,#ff456f,#ffabc0);box-shadow:0 0 13px #ff547e;animation:load 2.7s forwards}
+@keyframes load{to{width:100%}}
+.cat{font-family:"Cormorant Garamond",serif;color:#ffd9e1;font-size:48px}
+.counter{display:flex;justify-content:center;gap:clamp(25px,7vw,65px);margin:28px 0 34px}
+.counter div{display:flex;flex-direction:column}
+.counter strong{font-family:"Cormorant Garamond",serif;font-size:58px;color:#ffe1e8;text-shadow:0 0 16px rgba(255,92,130,.55)}
+.counter small{font-size:8px;letter-spacing:3px;color:#9f6879}
+.main-btn,.ghost-btn{border-radius:999px;padding:12px 29px;letter-spacing:2px;font-size:10px;cursor:pointer;transition:.25s}
+.main-btn{border:1px solid #ff527d;background:linear-gradient(180deg,#861638,#4b0924);box-shadow:0 0 20px rgba(255,45,105,.35),inset 0 0 12px rgba(255,140,165,.08)}
+.main-btn:hover{transform:translateY(-2px);box-shadow:0 0 30px rgba(255,45,105,.55)}
+.ghost-btn{border:1px solid rgba(255,100,140,.25);background:transparent;color:#ba8798}
+.memory-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 3px 25px;scrollbar-width:none}
+.memory-track::-webkit-scrollbar{display:none}
+.memory{min-width:47%;scroll-snap-align:center;padding:6px;border-radius:16px;background:rgba(45,7,23,.8);border:1px solid rgba(255,105,145,.18);box-shadow:0 10px 30px #000}
+.photo{height:310px;border-radius:11px;display:grid;place-items:center;text-align:center;font-family:"Cormorant Garamond",serif;font-size:28px;color:#f6c3d0;
+background:linear-gradient(145deg,#7a2947,#1b0610 58%,#9a3858)}
+.letter-card{position:relative;width:min(90vw,590px);max-height:88vh;overflow:auto;padding:34px clamp(25px,6vw,60px);
+background:linear-gradient(145deg,rgba(49,6,26,.96),rgba(13,2,8,.98));border:1px solid rgba(255,85,130,.22);
+border-radius:14px;box-shadow:0 0 50px rgba(255,0,75,.12)}
+.letter-card h2{text-align:left;font-size:27px;color:#ffc2d0;margin:23px 0 18px}
+.from{text-align:left;color:#7f5361;font-size:9px;letter-spacing:1px}
+.letter-text{border:1px solid rgba(255,95,135,.08);border-radius:9px;padding:14px 17px;background:rgba(20,2,10,.55)}
+.letter-text p{font-family:"Cormorant Garamond",serif;font-size:18px;line-height:1.55;color:#e5c8d0}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.reason-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:25px auto;width:min(94vw,620px)}
+.reason-grid article{padding:19px;border:1px solid rgba(255,95,135,.12);border-radius:13px;background:rgba(37,5,19,.62);text-align:left}
+.reason-grid b{font-size:9px;letter-spacing:3px;color:#ff7698}
+.reason-grid h3{margin:8px 0;color:#ffc0cf;font-size:24px}
+.reason-grid p{margin:0;color:#9f7b87;font-size:11px;line-height:1.6}
+.wish{max-width:540px;margin:25px auto 30px;font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1.6;color:#d9bac4}
+.wish-orbit{width:120px;height:120px;margin:auto;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,100,140,.4);
+box-shadow:0 0 0 13px rgba(255,60,110,.035),0 0 35px rgba(255,60,110,.3);font-size:50px;color:#ff91ad}
+.big-heart{font-size:75px;color:#ff668d;text-shadow:0 0 30px #ff285f;animation:pulse 1.2s infinite}
+@keyframes pulse{50%{transform:scale(1.13)}}
+.signature{font-family:"Cormorant Garamond",serif;color:#bd8d9c;font-size:18px;margin-bottom:28px}
+.signature strong{color:#ff9db4}
+#hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:50}
+.heart{position:absolute;top:-30px;color:#ff6c93;animation:heartFall linear forwards;font-size:14px}
+@keyframes heartFall{to{transform:translateY(110vh) rotate(420deg);opacity:0}}
+@media(max-width:520px){
+  .page{padding:14px}
+  .memory{min-width:68%}
+  .photo{height:270px}
+  .counter{gap:24px}
+  .counter strong{font-size:48px}
+  .reason-grid{gap:8px}
+  .reason-grid article{padding:14px}
+  .reason-grid h3{font-size:20px}
+}
+
+
+/* =========================
+   PAGE 9 - LOVE CARDS
+========================= */
+.love-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:min(94vw,700px);margin:28px auto 30px}
+.love-card{position:relative;padding:22px 15px;min-height:180px;border-radius:16px;background:linear-gradient(145deg,rgba(70,8,32,.85),rgba(18,2,10,.9));border:1px solid rgba(255,100,145,.18);box-shadow:0 12px 35px rgba(0,0,0,.5);transition:transform .3s,box-shadow .3s}
+.love-card:hover{transform:translateY(-8px);box-shadow:0 15px 40px rgba(255,40,100,.2)}
+.love-icon{width:48px;height:48px;margin:auto;border-radius:50%;display:grid;place-items:center;color:#ff9db5;font-size:24px;background:rgba(255,70,120,.1);border:1px solid rgba(255,100,145,.25)}
+.love-card h3{margin:12px 0 7px;color:#ffc1cf;font-size:22px}
+.love-card p{margin:0;color:#a98691;font-size:10px;line-height:1.7}
+
+
+
+
+
+/* =========================
+   PAGE 10 - PROMISE
+========================= */
+.promise-heart{width:100px;height:100px;margin:0 auto 25px;display:grid;place-items:center;border-radius:50%;color:#ff7898;font-size:48px;background:radial-gradient(circle,rgba(255,80,120,.25),rgba(255,0,70,.03) 60%,transparent 70%);border:1px solid rgba(255,100,140,.3);box-shadow:0 0 25px rgba(255,50,100,.25),0 0 0 15px rgba(255,50,100,.035);animation:promisePulse 1.5s infinite}
+@keyframes promisePulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.promise-box{width:min(90vw,520px);margin:0 auto 25px;padding:22px;border-radius:14px;background:rgba(42,5,20,.65);border:1px solid rgba(255,100,140,.13)}
+.promise-box p{margin:0;font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1.55;color:#e6c2cd;font-style:italic}
+@media(max-width:600px){.love-cards{grid-template-columns:1fr;max-height:330px;overflow-y:auto}.love-card{min-height:130px;padding:15px}.love-icon{width:38px;height:38px;font-size:18px}.love-card h3{font-size:19px}}
+
+
+
+
+
+/* Imgone */
+
+.round-photo {
+  border-radius: 20px; 
+  overflow: hidden;    
+}
+
+.round-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   
+  display: block;
+}
+
+
+
+
+
+
+
+
+.bear.cat {
+  width: 120px;        /* Isko aap apne hisab se 180px ya 200px bhi kar sakte hain */
+  height: 120px;       /* Width aur Height dono same honi chahiye round rehne ke liye */
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto;      /* Circle ko center mein rakhne ke liye */
+}
+
+.bear.cat img {
+  width: 60%;
+  height: 60%;
+   width: 120px;        /* Isko aap apne hisab se 180px ya 200px bhi kar sakte hain */
+  height: 120px;
+  object-fit: cover;
+  display: block;
+  border-radius: 50%;
+
+}
+
+
+
+
+
+.memory .photo {
+  border-radius: 16px; /* Corners ko round karne ke liye */
+  overflow: hidden;    /* Image ko container ki corners se bahar jaane se rokne ke liye */
+}
+
+.memory .photo img {
+  width: 60%;
+  height: 100%;
+  object-fit: contain; /* Is se poori image bina kate dikhegi */
+  display: block;
+}
+
+
+
+
+
+
+.wish-orbit {
+  position: relative;
+  border-radius: 50%;
+  overflow: hidden;    /* Image ko circle boundary ke andar rakhne ke liye */
+}
+
+.wish-orbit img {
+   width: 60%;
+  height: 60%;
+   width: 110px;        /* Isko aap apne hisab se 180px ya 200px bhi kar sakte hain */
+  height: 110px;
+  object-fit: cover;   /* Image pichke bina pure circle ko cover karegi */
+  display: block;
+  border-radius: 50%;
+}
+
+
+
+
+
+
+.love-icon {
+  width: 70px;           /* Frame ka size */
+  height: 70px;          /* Width aur Height same rakhein round rehne ke liye */
+  border-radius: 50%;
+  overflow: hidden;      /* Image boundary se bahar nahi niklegi */
+  margin: 0 auto;        /* Center align ke liye */
+}
+
+.love-icon img {
+  width: 60%;
+  height: 60%;
+  width: 70px;           /* Frame ka size */
+  height: 70px; 
+  object-fit: cover;     /* Image stretch hue bina perfect fit ho jayegi */
+  display: block;
+}
+
+
+
+
+
+
+
+
+
+
+.promise-heart {
+  width: 120px;        /* Apni pasand ke hisab se 100px, 140px ya 150px kar sakte hain */
+  height: 120px;       /* Circle ke liye Width aur Height bilkul barabar honi chahiye */
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto;      /* Center align rakhne ke liye */
+}
+
+.promise-heart img {
+  width: 70%;
+  height: 70%;
+  width: 120px;        /* Apni pasand ke hisab se 100px, 140px ya 150px kar sakte hain */
+  height: 120px;       /* Circle ke liye Width aur Height bilkul barabar honi chahiye */
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}

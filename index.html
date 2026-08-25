@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Happy Birthday, My Girl ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<div class="bg-glow glow-a"></div>
+<div class="bg-glow glow-b"></div>
+
+
+<main class="app">
+
+
+  <!-- =========================
+       PAGE 1 - PASSWORD
+  ========================== -->
+
+  <section class="page active" id="page1">
+
+    <div class="pass-card">
+
+      <button class="close" id="hintBtn">
+        ×
+      </button>
+
+      <div class="round-photo photo-main">
+        <img src="0.jpeg" alt="" >
+        <!-- YOUR<br>PHOTO -->
+        
+      </div>
+
+      <div class="pass-label">
+        PASSKEY • 2026
+      </div>
+
+      <p class="tiny">
+        Enter the secret code to unlock ♡
+      </p>
+
+
+      <div class="pin-dots" id="dots">
+        <i></i>
+        <i></i>
+        <i></i>
+        <i></i>
+      </div>
+
+
+      <div class="keypad">
+
+        <button data-num="1">1</button>
+        <button data-num="2">2</button>
+        <button data-num="3">3</button>
+
+        <button data-num="4">4</button>
+        <button data-num="5">5</button>
+        <button data-num="6">6</button>
+
+        <button data-num="7">7</button>
+        <button data-num="8">8</button>
+        <button data-num="9">9</button>
+
+        <button data-action="clear">⌫</button>
+        <button data-num="0">0</button>
+        <button data-action="enter">↵</button>
+
+      </div>
+
+      <p id="error" class="error"></p>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       PAGE 2 - LOADING
+  ========================== -->
+
+  <section class="page" id="page2">
+
+    <div class="center">
+
+      <div class="bear">
+        🙈
+      </div>
+
+      <div class="hmm">
+        Hmm
+      </div>
+
+      <h1 class="loading-title">
+        Loading something
+        <span>special...</span>
+      </h1>
+
+      <div class="loader">
+        <span></span>
+      </div>
+
+      <div class="tiny">
+        • JUST FOR YOU •
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       PAGE 3 - BIRTHDAY
+  ========================== -->
+
+  <section class="page" id="page3">
+
+    <div class="center">
+
+      <div class="bear cat">
+        <img src="3.jpeg" alt="">
+      </div>
+
+      <h1>
+        Happy Birthday
+        <span>My Girl</span>
+        🎀
+      </h1>
+
+      <p class="soft">
+        You have completed
+      </p>
+
+
+      <div class="counter">
+
+        <div>
+          <strong>19</strong>
+          <small>YEARS</small>
+        </div>
+
+        <div>
+          <strong>0</strong>
+          <small>MONTHS</small>
+        </div>
+
+        <div>
+          <strong>0</strong>
+          <small>DAYS</small>
+        </div>
+
+      </div>
+
+
+      <button
+        class="main-btn"
+        data-next="4"
+      >
+        NEXT ♡
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       PAGE 4 - MEMORIES
+  ========================== -->
+
+  <section class="page" id="page4">
+
+    <div class="center wide">
+
+      <h1>
+        Special
+        <span>Memories</span>
+      </h1>
+
+      <p class="soft">
+        Swipe for more ✦
+      </p>
+
+
+      <div class="memory-track">
+
+
+        <div class="memory">
+          <div class="photo">
+            <img src="9.jpeg" alt="">
+          </div>
+        </div>
+
+
+        <div class="memory">
+          <div class="photo">
+            <img src="8.jpeg" alt="">
+          </div>
+        </div>
+
+
+        <div class="memory">
+          <div class="photo">
+            <img src="9.jpeg" alt="">
+          </div>
+        </div>
+
+
+        <div class="memory">
+          <div class="photo">
+            <img src="10.jpeg" alt="">
+          </div>
+        </div>
+
+
+      </div>
+
+
+      <button
+        class="main-btn"
+        data-next="5"
+      >
+        ♡ MESSAGE
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       PAGE 5 - LETTER
+  ========================== -->
+
+  <section class="page" id="page5">
+
+    <div class="letter-card">
+
+      <button
+        class="close"
+        data-next="4"
+      >
+        ×
+      </button>
+
+
+      <div class="tiny">
+        JUST FOR YOU ✨
+      </div>
+
+
+      <p class="from">
+        From someone who loves you
+      </p>
+
+
+      <h2>
+        Happy Birthday, Love 💗
+      </h2>
+
+
+      <div class="letter-text">
+
+        <p>
+          You are the most beautiful part
+          of my life, and I'm so lucky to
+          have you.
+        </p>
+
+        <p>
+          Your smile makes my days better,
+          and your presence makes everything
+          feel special.
+        </p>
+
+        <p>
+          I hope your birthday is filled with
+          happiness, love, and endless smiles.
+        </p>
+
+        <p>
+          Always stay happy — because your
+          happiness means a lot to me. ❤️
+        </p>
+
+      </div>
+
+
+      <div class="actions">
+
+        <button
+          class="main-btn"
+          id="celebrate"
+          data-next="6"
+        >
+          CELEBRATE ✨
+        </button>
+
+
+        <button
+          class="ghost-btn"
+          data-next="1"
+        >
+          RESTART ↻
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       PAGE 6 - REASONS
+  ========================== -->
+
+  <section class="page" id="page6">
+
+    <div class="center wide">
+
+      <h1>
+        Things I
+        <span>Love</span>
+        About You
+      </h1>
+
+      <p class="soft">
+        A few of a million reasons ♡
+      </p>
+
+
+      <div class="reason-grid">
+
+
+        <article>
+
+          <b>01</b>
+
+          <h3>
+            Your Smile
+          </h3>
+
+          <p>
+            It can make an ordinary day
+            feel beautiful.
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <b>02</b>
+
+          <h3>
+            Your Heart
+          </h3>
+
+          <p>
+            You care deeply and make people
+            feel loved.
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <b>03</b>
+
+          <h3>
+            Your Energy
+          </h3>
+
+          <p>
+            You bring a little more light
+            wherever you go.
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <b>04</b>
+
+          <h3>
+            Simply You
+          </h3>
+
+          <p>
+            There is nobody else I would
+            rather celebrate.
+          </p>
+
+        </article>
+
+
+      </div>
+
+
+      <button
+        class="main-btn"
+        data-next="7"
+      >
+        ONE MORE ♡
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       PAGE 7 - WISH
+  ========================== -->
+
+  <section class="page" id="page7">
+
+    <div class="center">
+
+      <div class="wish-orbit">
+      
+        <img src="5.jpeg" alt="">
+      </div>
+
+
+      <h1>
+        My Birthday
+        <span>Wish</span>
+        ✨
+      </h1>
+
+
+      <p class="wish">
+
+        May this year bring you every
+        beautiful thing you deserve —
+        peace, laughter, success, love,
+        and countless moments worth
+        remembering.
+
+      </p>
+
+
+      <button
+        class="main-btn"
+        data-next="8"
+      >
+        FINAL SURPRISE 🎁
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       PAGE 8 - FINAL
+  ========================== -->
+
+  <section class="page" id="page8">
+
+    <div class="center final">
+
+      <div class="big-heart">
+        ♥
+      </div>
+
+
+      <h1>
+        Happy Birthday,
+        <span>Beautiful</span>
+        ♡
+      </h1>
+
+
+      <p class="wish">
+
+        This little website is just a tiny
+        reminder of how special you are.
+
+      </p>
+
+
+      <div class="signature">
+
+        With all my love,
+
+        <br>
+
+        <strong>
+          Me ♡
+        </strong>
+
+      </div>
+
+
+      <button
+        class="main-btn"
+        data-next="9"
+      >
+        NEXT SURPRISE ♡
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+
+  <!-- =========================
+     PAGE 9 - SPECIAL REASONS
+========================= -->
+
+<section class="page" id="page9">
+
+  <div class="center wide">
+
+    <div class="tiny">
+      JUST A FEW THINGS ♡
+    </div>
+
+    <h1>
+      Why You're
+      <span>Special</span>
+    </h1>
+
+    <p class="soft">
+      There are a million reasons...
+    </p>
+
+    <div class="love-cards">
+
+      <div class="love-card">
+        <div class="love-icon">
+          <img src="16..jpeg" alt="">
+        </div>
+        <h3>Your Smile</h3>
+        <p>
+          Your smile has a way of making
+          everything feel better.
+        </p>
+      </div>
+
+      <div class="love-card">
+        <div class="love-icon">
+          <img src="18.jpeg" alt="">
+        </div>
+        <h3>Your Kindness</h3>
+        <p>
+          Your beautiful heart is one of
+          the things I admire most.
+        </p>
+      </div>
+
+      <div class="love-card">
+        <div class="love-icon">
+          <img src="15.jpeg" alt="">
+        </div>
+        <h3>Your Presence</h3>
+        <p>
+          Just having you around makes
+          ordinary moments special.
+        </p>
+      </div>
+
+    </div>
+
+    <button
+      class="main-btn"
+      data-next="10"
+    >
+      ONE LAST THING ♡
+    </button>
+
+  </div>
+
+</section>
+
+
+
+
+
+
+
+
+<!-- =========================
+     PAGE 10 - PROMISE
+========================= -->
+
+<section class="page" id="page10">
+
+  <div class="center final">
+
+    <div class="promise-heart">
+      <img src="lst.jpeg" alt="">
+    </div>
+
+    <div class="tiny">
+      A LITTLE PROMISE
+    </div>
+
+    <h1>
+      Always Keep
+      <span>Smiling</span> ♡
+    </h1>
+
+    <p class="wish">
+
+      No matter where life takes us,
+      I hope you always remember how
+      incredibly special you are.
+
+    </p>
+
+    <div class="promise-box">
+
+      <p>
+        "I may not be able to make
+        every day perfect...
+        but I'll always wish for your
+        happiness."
+      </p>
+
+    </div>
+
+    <div class="signature">
+
+      Forever wishing you happiness,
+
+      <br>
+
+      <strong>
+        Happy Birthday ♡
+      </strong>
+
+    </div>
+
+    <button
+      class="main-btn"
+      data-next="1"
+    >
+      START AGAIN ↻
+    </button>
+
+  </div>
+
+</section>
+
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
